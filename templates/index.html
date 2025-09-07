@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Statement Converter</title>
+</head>
+<body>
+    <h2>Upload Your Bank Statement PDFs</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="pdf_files" accept=".pdf" multiple required>
+        <br><br>
+        <input type="email" name="email" placeholder="Optional: enter email to receive Excel">
+        <br><br>
+        <button type="submit">Convert to Excel</button>
+    </form>
+    <p>Supports multiple PDFs, multi-page statements, automatic categorization, and email delivery.</p>
+</body>
+</html>
